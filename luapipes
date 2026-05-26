@@ -1,3 +1,4 @@
 #!/bin/bash
 
-LUA_PATH="C:\\Users\\User 1\\Documents\\projects\\luapipes\\src\\?.lua" lua src/main.lua
+dir=$(pwd -W | sed '/\// s|/|\\|g')
+LUA_PATH="${dir}\\src\\?.lua" lua src/main.lua
